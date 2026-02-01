@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Мой мини HTTP Server</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+    <img src="/images/logo.jpg" alt="Logo" width="100">
+    <h1>Мой мини HTTP-сервер</h1>
+    <p>Учебный проект на чистой Java (без Spring)</p>
+</header>
+
+<hr>
+
+<section>
+    <h2>GET запросы</h2>
+
+    <a href="/api/users" target="_blank">GET /api/users</a><br>
+    <a href="/api/users?id=1" target="_blank">GET /api/users?id=1</a><br>
+    <a href="/api/products" target="_blank">GET /api/products</a><br>
+    <a href="/api/orders" target="_blank">GET /api/orders</a><br>
+
+    <img src="/images/api.jpg" alt="API" width="320">
+</section>
+
+<hr>
+
+<section>
+    <h2>POST /api/users</h2>
+
+    <label>Имя:</label><br>
+    <input id="nameInput" value="Alex"><br>
+
+    <label>Email:</label><br>
+    <input id="emailInput" value="alex@example.com"><br>
+
+    <button id="createUserButton">Создать пользователя</button>
+
+    <h3>Ответ сервера:</h3>
+    <pre id="resultBox">Нажми кнопку POST</pre>
+</section>
+
+<hr>
+
+<section>
+    <h2>Сессия</h2>
+
+    <button id="counterBtn">GET /counter</button>
+    <button id="logoutBtn">Logout</button>
+
+    <h3>Ответ сессии:</h3>
+    <pre id="sessionBox">—</pre>
+</section>
+
+<hr>
+
+<footer>
+    <p>
+        ✔ Router &nbsp;
+        ✔ Static files &nbsp;
+        ✔ API &nbsp;
+        ✔ Sessions &nbsp;
+        ✔ Security headers
+    </p>
+    <p>
+        Учебный проект • Java HTTP Server
+    </p>
+</footer>
+
+<script src="/app.js"></script>
+
+</body>
+</html>
